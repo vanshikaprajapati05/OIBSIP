@@ -10,7 +10,7 @@ This project uses Natural Language Processing (NLP) and Machine Learning to clas
 - Spam messages: 653
 
 ## Technologies Used
-- Python
+- Python Programming
 - Pandas
 - NumPy
 - Matplotlib
